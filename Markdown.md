@@ -1,4 +1,6 @@
-Any content within this will be read as markdown. Uses the Showdown library.
+Represents contents that need to be expanded from markdown syntax to HTML. Uses the [Showdown](https://github.com/showdownjs/showdown) converter.
+
+Content within the tags will be rendered as markdown. *Careful: if your code editor automatically formats text inside elements, the extra spacing will cause the markdown to display as plain text.* This tag can be combined inside other tags.
 
 Something written like this:
 ```
