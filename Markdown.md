@@ -18,3 +18,6 @@ Expands to the following:
    <li>Bulleted item 2</li>
 </ul>
 ```
+
+# Content
+Any valid markdown is accepted.
